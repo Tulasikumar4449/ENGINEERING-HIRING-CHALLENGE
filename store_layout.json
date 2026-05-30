@@ -1,0 +1,22 @@
+{
+  "STORE_BLR_002": {
+    "cameras": {
+      "CAM_ENTRY_01": {
+        "zones": [
+          {"zone_id": "ENTRY_THRESHOLD", "rect": [0, 0, 1920, 180]},
+          {"zone_id": "SKINCARE", "rect": [0, 180, 960, 540]}
+        ]
+      },
+      "CAM_MAIN_01": {
+        "zones": [
+          {"zone_id": "FLOOR", "rect": [0, 0, 1920, 1080]}
+        ]
+      },
+      "CAM_BILLING_01": {
+        "zones": [
+          {"zone_id": "BILLING", "rect": [0, 0, 1920, 1080]}
+        ]
+      }
+    }
+  }
+}
